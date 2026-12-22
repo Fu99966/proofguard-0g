@@ -1,5 +1,7 @@
 # ProofGuard
 
+![ProofGuard cover: three votes before a transaction can execute](docs/cover.jpg)
+
 > **A verifiable AI transaction firewall for autonomous onchain agents.**
 >
 > 让第二个可信大脑，拦在交易之前。
